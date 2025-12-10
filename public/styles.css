@@ -1,0 +1,39 @@
+body {
+  background: #082032;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.titulo {
+  margin-top: 30px;
+  font-size: 32px;
+  color: #FF4C29;
+}
+
+table {
+  margin: 30px auto;
+  width: 80%;
+  border-collapse: collapse;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+th, td {
+  border: 1px solid #fff;
+  padding: 10px;
+}
+
+th {
+  background: #FF4C29;
+}
+
+button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 18px;
+  background: #FF4C29;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
